@@ -27,7 +27,7 @@
 	<key>openTypeHheaDescender</key>
 	<integer>-483</integer>
 	<key>openTypeHheaLineGap</key>
-	<integer>0</integer>
+	<integer>278</integer>
 	<key>openTypeNameCompatibleFullName</key>
 	<string>Plum Mono Regular</string>
 	<key>openTypeNameDescription</key>
@@ -101,7 +101,7 @@ Except as contained in this notice, the names of Gnome, the Gnome Foundation, an
 	<key>openTypeNameUniqueID</key>
 	<string>PlumMono: 2026</string>
 	<key>openTypeNameVersion</key>
-	<string>Version 1.003</string>
+	<string>Version 1.004</string>
 	<key>openTypeOS2CodePageRanges</key>
 	<array>
 		<integer>0</integer>
@@ -145,7 +145,9 @@ Except as contained in this notice, the names of Gnome, the Gnome Foundation, an
 		<integer>4</integer>
 	</array>
 	<key>openTypeOS2Selection</key>
-	<array/>
+	<array>
+		<integer>7</integer>
+	</array>
 	<key>openTypeOS2StrikeoutPosition</key>
 	<integer>530</integer>
 	<key>openTypeOS2StrikeoutSize</key>
@@ -175,7 +177,7 @@ Except as contained in this notice, the names of Gnome, the Gnome Foundation, an
 	<key>openTypeOS2TypoDescender</key>
 	<integer>-492</integer>
 	<key>openTypeOS2TypoLineGap</key>
-	<integer>410</integer>
+	<integer>614</integer>
 	<key>openTypeOS2UnicodeRanges</key>
 	<array>
 		<integer>0</integer>
@@ -274,7 +276,7 @@ Except as contained in this notice, the names of Gnome, the Gnome Foundation, an
 	<key>versionMajor</key>
 	<integer>1</integer>
 	<key>versionMinor</key>
-	<integer>3</integer>
+	<integer>4</integer>
 	<key>xHeight</key>
 	<integer>1120</integer>
 </dict>
