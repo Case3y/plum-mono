@@ -21,6 +21,8 @@ visual character, using DejaVu Sans Mono designs as a basis with custom adjustme
 
 ## Modifications
 
+![Plum Mono vs Hack](imgs/plummono_vs_hack.png)
+
 ### Replaced glyphs
 
 Taken from DejaVu Sans Mono and **emboldened** (interpolated between the Regular and Bold
@@ -39,12 +41,30 @@ weights):
 ### Other adjustments
 
 - **Asterisk** `*` — vertically centered to align with `+`
-- **Underscore** `_` — extended to full width so adjacent underscores connect (`__` → no gap)
+- **Underscore** `_` — extended to full width so adjacent underscores connect (`__` → no gap);
+  thickness in Regular/Italic adjusted to match `+ - =`
+- **Arrows** `↑ ↓ ← →` — redesigned and centered on the `+` axis
+- **Ornamental brackets** `U+2768–U+2775` — centered on `+`; added to Italic/BoldItalic
+- **Braille Patterns** `U+2800–U+28FF` — complete square-dot block in all four styles
 - **Digit `1`** — top serif angle adjusted to a middle ground between Hack and DejaVu
 - **Digit `0`** — slashed zero, with a consistent slash width across all four styles
 - **Combining marks** — 67 marks (U+0300–036F) ported into Regular so it covers the same
   codepoints as Bold/Italic/BoldItalic, plus `mark`/`mkmk` GPOS positioning.
   Details: [COMBINING_MARKS.md](COMBINING_MARKS.md)
+- **Vertical metrics** — `hhea` and `OS/2` Typo metrics unified, with `USE_TYPO_METRICS` enabled
+
+![Plum Mono details](imgs/plummono_details.png)
+
+### Braille
+
+All four styles include the complete Braille Patterns block (U+2800–U+28FF), using square dots
+that match the punctuation style. Italic and BoldItalic keep the patterns upright.
+
+![Square-dot Braille](imgs/plummono_braille.png)
+
+### Code specimen
+
+![Code specimen](imgs/plummono_code.png)
 
 ### Zero variants
 

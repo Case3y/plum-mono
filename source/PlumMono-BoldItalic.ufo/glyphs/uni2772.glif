@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="uni2772" format="1">
+  <advance width="1233"/>
+  <unicode hex="2772"/>
+  <outline>
+    <contour>
+      <point x="457" y="33" type="line" name="hr00"/>
+      <point x="457" y="1251" type="line"/>
+      <point x="689" y="1482" type="line" name="av02"/>
+      <point x="776" y="1395" type="line"/>
+      <point x="580" y="1200" type="line"/>
+      <point x="580" y="84" type="line" name="dh01"/>
+      <point x="776" y="-111" type="line"/>
+      <point x="689" y="-198" type="line" name="av01"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2017-07-11 17:15:08 +0000</string>
+    </dict>
+  </lib>
+</glyph>

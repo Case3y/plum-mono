@@ -4,16 +4,21 @@
   <unicode hex="2193"/>
   <outline>
     <contour>
-      <point x="254" y="291" type="line" name="hr00"/>
-      <point x="374" y="411" type="line"/>
-      <point x="504" y="281" type="line" name="dh01"/>
-      <point x="504" y="1101" type="line" name="av01"/>
-      <point x="728" y="1101" type="line"/>
-      <point x="728" y="281" type="line" name="dh02"/>
-      <point x="858" y="411" type="line"/>
-      <point x="978" y="291" type="line"/>
-      <point x="688" y="0" type="line" name="ab01"/>
-      <point x="546" y="0" type="line"/>
+      <point x="1046" y="373.79" type="line"/>
+      <point x="616" y="0" type="line"/>
+      <point x="186" y="373.79" type="line"/>
+      <point x="320.49" y="528.51" type="line"/>
+      <point x="458.72" y="408.35" type="line"/>
+      <point x="488.91" y="382.11"/>
+      <point x="504" y="388.99"/>
+      <point x="504" y="428.99" type="curve"/>
+      <point x="504" y="1440" type="line"/>
+      <point x="728" y="1440" type="line"/>
+      <point x="728" y="428.99" type="line"/>
+      <point x="728" y="388.99"/>
+      <point x="743.09" y="382.11"/>
+      <point x="773.28" y="408.35" type="curve"/>
+      <point x="911.51" y="528.51" type="line"/>
     </contour>
   </outline>
   <lib>

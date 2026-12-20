@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="uni2775" format="1">
+  <advance width="1233"/>
+  <unicode hex="2775"/>
+  <outline>
+    <contour>
+      <point x="250" y="-87" type="line" name="dh01"/>
+      <point x="303" y="-87" type="line" name="dv01" smooth="yes"/>
+      <point x="450" y="-87"/>
+      <point x="480" y="-50"/>
+      <point x="480" y="121" type="curve" name="sh01" smooth="yes"/>
+      <point x="480" y="347" type="line" name="sh02" smooth="yes"/>
+      <point x="480" y="536"/>
+      <point x="520" y="611"/>
+      <point x="636" y="643" type="curve" name="ih01"/>
+      <point x="523" y="673"/>
+      <point x="480" y="746"/>
+      <point x="480" y="938" type="curve" name="hr01" smooth="yes"/>
+      <point x="480" y="1163" type="line" name="sh03" smooth="yes"/>
+      <point x="480" y="1335"/>
+      <point x="450" y="1372"/>
+      <point x="303" y="1372" type="curve" smooth="yes"/>
+      <point x="250" y="1372" type="line" name="hr02"/>
+      <point x="250" y="1502" type="line" name="dv02"/>
+      <point x="415" y="1502" type="line" smooth="yes"/>
+      <point x="674" y="1502"/>
+      <point x="741" y="1435"/>
+      <point x="741" y="1167" type="curve" name="sh04" smooth="yes"/>
+      <point x="741" y="948" type="line" smooth="yes"/>
+      <point x="741" y="768"/>
+      <point x="787" y="708"/>
+      <point x="936" y="708" type="curve" smooth="yes"/>
+      <point x="983" y="708" type="line" name="hr03"/>
+      <point x="983" y="578" type="line" name="sh05"/>
+      <point x="936" y="578" type="line" smooth="yes"/>
+      <point x="788" y="578"/>
+      <point x="741" y="519"/>
+      <point x="741" y="335" type="curve" smooth="yes"/>
+      <point x="741" y="118" type="line" name="dh02" smooth="yes"/>
+      <point x="741" y="-150"/>
+      <point x="674" y="-218"/>
+      <point x="415" y="-218" type="curve" smooth="yes"/>
+      <point x="250" y="-218" type="line" name="hr04"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2017-07-11 17:15:08 +0000</string>
+    </dict>
+  </lib>
+</glyph>
