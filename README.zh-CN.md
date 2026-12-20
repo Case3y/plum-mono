@@ -21,6 +21,8 @@ Plum Mono 派生自 [Hack](https://github.com/source-foundry/Hack) 字体，Hack
 
 ## 修改内容
 
+![Plum Mono 与 Hack 对比](imgs/plummono_vs_hack.png)
+
 ### 替换的字形
 
 取自 DejaVu Sans Mono 并**加粗**（在 Regular 与 Bold 之间插值）：
@@ -38,12 +40,30 @@ Plum Mono 派生自 [Hack](https://github.com/source-foundry/Hack) 字体，Hack
 ### 其他调整
 
 - **星号** `*` —— 垂直居中，与 `+` 对齐
-- **下划线** `_` —— 拉满字宽，相邻下划线相连（`__` 无断口）
+- **下划线** `_` —— 拉满字宽，相邻下划线相连（`__` 无断口）；Regular/Italic 的厚度
+  调整为与 `+ - =` 一致
+- **箭头** `↑ ↓ ← →` —— 重新设计，并居中于 `+` 的数学轴
+- **装饰括号** `U+2768–U+2775` —— 居中于 `+`，并补齐 Italic/BoldItalic
+- **盲文点阵** `U+2800–U+28FF` —— 四个字重均包含完整方形点阵
 - **数字 `1`** —— 顶部衬线角度取 Hack 与 DejaVu 的折中
 - **数字 `0`** —— 斜杠零，四个字重的斜杠粗细一致
 - **组合标记** —— 向 Regular 移植 67 个标记（U+0300–036F），使其覆盖的码位与
   Bold/Italic/BoldItalic 一致，并加入 `mark`/`mkmk` GPOS 定位。
   详见 [COMBINING_MARKS.md](COMBINING_MARKS.md)
+- **垂直度量** —— 统一 `hhea` 与 `OS/2` Typo 度量，并开启 `USE_TYPO_METRICS`
+
+![Plum Mono 细节](imgs/plummono_details.png)
+
+### 盲文
+
+四个字重都包含完整的盲文点阵区块（U+2800–U+28FF），采用与标点风格一致的方形点阵；
+Italic / BoldItalic 中的盲文保持直立。
+
+![方形点盲文](imgs/plummono_braille.png)
+
+### 代码展示
+
+![代码展示](imgs/plummono_code.png)
 
 ### 零的两种形态
 
