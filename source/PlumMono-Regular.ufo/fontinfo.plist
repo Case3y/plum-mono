@@ -27,7 +27,7 @@
 	<key>openTypeHheaDescender</key>
 	<integer>-483</integer>
 	<key>openTypeHheaLineGap</key>
-	<integer>278</integer>
+	<integer>0</integer>
 	<key>openTypeNameCompatibleFullName</key>
 	<string>Plum Mono Regular</string>
 	<key>openTypeNameDescription</key>
@@ -173,11 +173,11 @@ Except as contained in this notice, the names of Gnome, the Gnome Foundation, an
 		<integer>0</integer>
 	</array>
 	<key>openTypeOS2TypoAscender</key>
-	<integer>1556</integer>
+	<integer>1901</integer>
 	<key>openTypeOS2TypoDescender</key>
-	<integer>-492</integer>
+	<integer>-483</integer>
 	<key>openTypeOS2TypoLineGap</key>
-	<integer>614</integer>
+	<integer>0</integer>
 	<key>openTypeOS2UnicodeRanges</key>
 	<array>
 		<integer>0</integer>
